@@ -1,0 +1,44 @@
+/* WNP Brand Colors - CSS Custom Properties */
+
+:root {
+  /* Primary Colors */
+  --wnp-sandstone: #F4F2E4;
+  --wnp-midnight: #1A1D21;
+
+  /* Spring Blue */
+  --wnp-spring-blue-light: #CDE6F7;
+  --wnp-spring-blue: #9DBEE1;
+  --wnp-spring-blue-dark: #08648A;
+
+  /* Amethyst */
+  --wnp-amethyst-light: #CD9BC3;
+  --wnp-amethyst: #AF72A0;
+  --wnp-amethyst-dark: #42263F;
+
+  /* Yucca */
+  --wnp-yucca-light: #E3E5A4;
+  --wnp-yucca: #C5CF42;
+  --wnp-yucca-dark: #989B37;
+
+  /* Ochre */
+  --wnp-ochre-light: #FCCEB7;
+  --wnp-ochre: #E16E2B;
+  --wnp-ochre-dark: #AD5326;
+}
+
+/* Usage examples:
+ *
+ * body {
+ *   background-color: var(--wnp-sandstone);
+ *   color: var(--wnp-midnight);
+ * }
+ *
+ * .btn-primary {
+ *   background-color: var(--wnp-spring-blue-dark);
+ *   color: var(--wnp-sandstone);
+ * }
+ *
+ * .accent {
+ *   color: var(--wnp-ochre);
+ * }
+ */

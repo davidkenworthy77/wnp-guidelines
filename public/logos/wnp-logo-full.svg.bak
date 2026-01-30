@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 150" fill="none">
+  <!-- Icon: Blue Arc -->
+  <path d="M25 75 Q25 25 75 25" stroke="#9DBEE1" stroke-width="14" fill="none" stroke-linecap="round"/>
+
+  <!-- Icon: Purple Mountain -->
+  <path d="M55 20 L95 75 L80 75 L80 50 L55 20Z" fill="#AF72A0"/>
+
+  <!-- Icon: Green Cactus -->
+  <path d="M20 130 L20 95 L10 95 L10 85 L20 85 L20 75 L30 75 L30 95 L40 95 L40 105 L30 105 L30 130 Z" fill="#C5CF42"/>
+
+  <!-- Icon: Orange Trail -->
+  <path d="M60 130 L60 100 Q60 80 80 80 Q100 80 100 100 L100 110 L110 110 L110 115 Q110 130 130 115" stroke="#E16E2B" stroke-width="12" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Text: western -->
+  <text x="160" y="55" font-family="Arial Rounded MT Bold, Arial, sans-serif" font-size="42" font-weight="bold" fill="#F4F2E4" letter-spacing="2">western</text>
+
+  <!-- Text: national -->
+  <text x="160" y="97" font-family="Arial Rounded MT Bold, Arial, sans-serif" font-size="42" font-weight="bold" fill="#F4F2E4" letter-spacing="2">national</text>
+
+  <!-- Text: parks -->
+  <text x="160" y="139" font-family="Arial Rounded MT Bold, Arial, sans-serif" font-size="42" font-weight="bold" fill="#F4F2E4" letter-spacing="2">parks</text>
+</svg>

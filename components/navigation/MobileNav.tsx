@@ -18,7 +18,7 @@ export function MobileNav() {
     <>
       {/* Mobile Header */}
       <header className="fixed left-0 right-0 top-0 z-50 flex h-16 items-center justify-between bg-midnight px-4 lg:hidden">
-        <Link href="/welcome/evolution" className="block hover:opacity-80 transition-opacity">
+        <Link href="/" className="block hover:opacity-80 transition-opacity">
           <Image
             src="/logos/wnp-logo-primary.png"
             alt="Western National Parks - Home"

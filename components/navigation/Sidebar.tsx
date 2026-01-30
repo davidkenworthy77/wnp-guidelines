@@ -15,7 +15,7 @@ export function Sidebar({ onNavigate }: SidebarProps) {
       <div className="flex h-full flex-col">
         {/* Logo */}
         <div className="flex items-center justify-center border-b border-sandstone/10 px-4 py-5">
-          <Link href="/welcome/evolution" className="block hover:opacity-80 transition-opacity">
+          <Link href="/" className="block hover:opacity-80 transition-opacity">
             <Image
               src="/logos/wnp-logo-primary.png"
               alt="Western National Parks - Home"
